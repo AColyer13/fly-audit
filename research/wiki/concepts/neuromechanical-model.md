@@ -1,0 +1,5 @@
+# Neuromechanical model
+
+A body, joints, and muscles or actuators in a physics engine. [[lobato-rios-2022-neuromechfly]] is 65 segments from one adult female. Its kinematic replay has no muscle or neuron model. A separate optimization in that paper adds coupled oscillators and spring-damper muscles. [[wang-chen-2024-neuromechfly-v2]] adds 721 ommatidia per eye, now also printed in the published supplementary note, plus odor sensors, ascending feedback, and leg adhesion, and still does not implement flight, egg laying, or feeding. Its 9-of-100 plume result uses an imported navigation algorithm. [[vaxenburg-2025-whole-body-model]] is a separate MuJoCo female with 102 degrees of freedom and, in Supplementary Table 2, 78 default actuators. Six of those are wing torques, eight are adhesion, and the tarsus and abdomen rows couple several degrees of freedom to one actuator. Flight and walking policies use 12 and 59 actions. The flight clips are Drosophila hydei.
+
+None of these is [[fruit-fly-audit]] evidence about human liking.
